@@ -1,0 +1,60 @@
+body {
+    font-family: Calibri;
+    background-color: #f4f4f4;
+}
+.container {
+    width: 75%;
+    margin: auto;
+    display: flex;
+    background: white;
+}
+.right {
+    width: 35%;
+    margin: auto;
+    background-color: #162c4c;
+    color: white;
+    padding: 100px 25px ;
+}
+
+.right h2 {
+    color: white;
+    border-bottom: 2px solid lightblue;
+}
+
+.left {
+    width: 65%;
+    padding: 20px;
+}
+
+h1 {
+    color: #162c4c;
+}
+
+h2 {
+    color: #162c4c;
+    border-bottom: 2px solid lightblue;
+}
+
+h4 {
+    color: rgb(79, 155, 183);
+}
+
+h5 {
+    color: rgb(79, 155, 183);
+    margin-top: 0;
+    margin-bottom: 0;
+}
+p {
+    font-size: 18px;
+}
+ul {
+    list-style-type: square;
+    font-size: 18px;
+    margin-top: 0;
+    margin-bottom: 0;
+}
+
+li {
+    margin-top: 0;
+    margin-bottom: 0;
+}
